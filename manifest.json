@@ -1,0 +1,67 @@
+{
+  "name": "dfc_neo_fatum_bridge",
+  "display_name": "DFC-NFC桥接",
+  "version": "1.0.0",
+  "description": "为 default_chatter 提供 Neo-Fatum 风格的私聊心理状态、用户画像、主动触发与历史压缩",
+  "author": "Lycoris radiata",
+  "license": "AGPL-v3.0",
+  "categories": ["chat"],
+  "tags": ["default_chatter", "neo_fatum", "private_chat", "mental_state", "bridge"],
+  "dependencies": {
+    "plugins": [
+      "default_chatter"
+    ],
+    "components": [
+      "default_chatter:chatter:default_chatter"
+    ]
+  },
+  "include": [
+    {
+      "component_type": "action",
+      "component_name": "set_reply_wait",
+      "dependencies": []
+    },
+    {
+      "component_type": "action",
+      "component_name": "schedule_proactive",
+      "dependencies": []
+    },
+    {
+      "component_type": "action",
+      "component_name": "nfc_record_habit",
+      "dependencies": []
+    },
+    {
+      "component_type": "action",
+      "component_name": "nfc_query_habits",
+      "dependencies": []
+    },
+    {
+      "component_type": "action",
+      "component_name": "nfc_query_activity_pattern",
+      "dependencies": []
+    },
+    {
+      "component_type": "event_handler",
+      "component_name": "dfc_neo_fatum_message_observer",
+      "dependencies": []
+    },
+    {
+      "component_type": "event_handler",
+      "component_name": "dfc_neo_fatum_prompt_state_injector",
+      "dependencies": []
+    },
+    {
+      "component_type": "service",
+      "component_name": "dfc_neo_fatum_state",
+      "dependencies": []
+    },
+    {
+      "component_type": "config",
+      "component_name": "config",
+      "dependencies": []
+    }
+  ],
+  "entry_point": "plugin.py",
+  "min_core_version": "1.0.0"
+}
